@@ -108,4 +108,4 @@ March 2021 - Sep 2021
 
 Open to opportunities in backend development, developer tooling, and automation. [Let's talk.](mailto:contact@carlosferreyra.com.ar)
 
-<sub>Last synced: 2026-12-03 07:30 UTC</sub>
+<sub>Last synced: 2026-12-04 07:58 UTC</sub>
