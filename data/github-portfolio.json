@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:05:44Z",
+  "generatedAt": "2026-12-10T03:09:42Z",
   "projects": [
     {
       "demo": "https://carlosferreyra.github.io/awesome-uvx/",
@@ -9,7 +9,7 @@
       "owner": "carlosferreyra",
       "primaryLanguage": "Python",
       "pushedAt": "2026-12-07T21:27:46Z",
-      "stars": 8,
+      "stars": 9,
       "tags": [
         "awesome",
         "awesome-list",
@@ -18,7 +18,7 @@
         "portfolio"
       ],
       "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/awesome-uvx",
-      "updatedAt": "2026-11-25T09:19:03Z",
+      "updatedAt": "2026-12-09T19:16:01Z",
       "url": "https://github.com/carlosferreyra/awesome-uvx"
     },
     {
@@ -124,7 +124,7 @@
       "owner": "carlosferreyra",
       "primaryLanguage": "Python",
       "pushedAt": "2026-12-07T21:27:46Z",
-      "stars": 8,
+      "stars": 9,
       "tags": [
         "awesome",
         "awesome-list",
@@ -133,7 +133,7 @@
         "portfolio"
       ],
       "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/awesome-uvx",
-      "updatedAt": "2026-11-25T09:19:03Z",
+      "updatedAt": "2026-12-09T19:16:01Z",
       "url": "https://github.com/carlosferreyra/awesome-uvx"
     },
     {
