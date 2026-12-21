@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:39:40Z",
+  "generatedAt": "2026-12-21T05:45:18Z",
   "projects": [
     {
       "demo": "https://carlosferreyra.github.io/awesome-uvx/",
@@ -28,7 +28,7 @@
       "nameWithOwner": "ectorial/wsr",
       "owner": "ectorial",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-20T18:17:47Z",
+      "pushedAt": "2026-12-21T03:09:09Z",
       "stars": 7,
       "tags": [
         "portfolio",
@@ -58,6 +58,23 @@
       "thumbnail": "https://opengraph.githubassets.com/portfolio/informatorioar/informatorio",
       "updatedAt": "2026-06-23T18:13:49Z",
       "url": "https://github.com/informatorioar/informatorio"
+    },
+    {
+      "demo": "https://carlosferreyra.github.io/profilectl/",
+      "description": "Cross-platform dotfiles automation with Rust",
+      "name": "profilectl",
+      "nameWithOwner": "carlosferreyra/profilectl",
+      "owner": "carlosferreyra",
+      "primaryLanguage": "Rust",
+      "pushedAt": "2026-12-21T02:41:33Z",
+      "stars": 0,
+      "tags": [
+        "portfolio",
+        "wip"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/profilectl",
+      "updatedAt": "2026-07-08T02:27:39Z",
+      "url": "https://github.com/carlosferreyra/profilectl"
     },
     {
       "demo": "https://carlosferreyra.github.io/codetwin/",
@@ -95,23 +112,6 @@
       "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/business-card",
       "updatedAt": "2026-11-06T02:58:03Z",
       "url": "https://github.com/carlosferreyra/business-card"
-    },
-    {
-      "demo": "https://carlosferreyra.github.io/profilectl/",
-      "description": "Cross-platform dotfiles automation with Rust",
-      "name": "profilectl",
-      "nameWithOwner": "carlosferreyra/profilectl",
-      "owner": "carlosferreyra",
-      "primaryLanguage": "Rust",
-      "pushedAt": "2026-07-08T02:28:32Z",
-      "stars": 0,
-      "tags": [
-        "portfolio",
-        "wip"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/profilectl",
-      "updatedAt": "2026-07-08T02:27:39Z",
-      "url": "https://github.com/carlosferreyra/profilectl"
     }
   ],
   "topic": "portfolio",
@@ -123,7 +123,7 @@
       "nameWithOwner": "ectorial/wsr",
       "owner": "ectorial",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-20T18:17:47Z",
+      "pushedAt": "2026-12-21T03:09:09Z",
       "stars": 7,
       "tags": [
         "portfolio",
@@ -134,24 +134,21 @@
       "url": "https://github.com/ectorial/wsr"
     },
     {
-      "demo": "https://carlosferreyra.github.io/awesome-uvx/",
-      "description": "A curated collection of Python CLI tools available via uvx or pipx.",
-      "name": "awesome-uvx",
-      "nameWithOwner": "carlosferreyra/awesome-uvx",
+      "demo": "https://carlosferreyra.github.io/profilectl/",
+      "description": "Cross-platform dotfiles automation with Rust",
+      "name": "profilectl",
+      "nameWithOwner": "carlosferreyra/profilectl",
       "owner": "carlosferreyra",
-      "primaryLanguage": "Python",
-      "pushedAt": "2026-12-19T04:41:19Z",
-      "stars": 9,
+      "primaryLanguage": "Rust",
+      "pushedAt": "2026-12-21T02:41:33Z",
+      "stars": 0,
       "tags": [
-        "awesome",
-        "awesome-list",
-        "awesome-lists",
-        "awesome-readme",
-        "portfolio"
+        "portfolio",
+        "wip"
       ],
-      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/awesome-uvx",
-      "updatedAt": "2026-12-09T19:16:01Z",
-      "url": "https://github.com/carlosferreyra/awesome-uvx"
+      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/profilectl",
+      "updatedAt": "2026-07-08T02:27:39Z",
+      "url": "https://github.com/carlosferreyra/profilectl"
     }
   ]
 }

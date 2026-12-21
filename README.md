@@ -29,22 +29,22 @@ A pre-alpha local CI runner scaffold; workflow execution and sandboxing are plan
 Curso Informatorio - Edicion 2025
 
 `Python` · [Source](https://github.com/informatorioar/informatorio) · [Website](https://informatorioar.github.io/informatorio/)
-### [codetwin](https://github.com/carlosferreyra/codetwin)
+### [profilectl](https://github.com/carlosferreyra/profilectl)
 
-A code to diagram/documentation generator.
+Cross-platform dotfiles automation with Rust
 
-`Rust` · [Source](https://github.com/carlosferreyra/codetwin) · [Website](https://carlosferreyra.github.io/codetwin/)
+`Rust` · [Source](https://github.com/carlosferreyra/profilectl) · [Website](https://carlosferreyra.github.io/profilectl/)
 <details>
 <summary>More projects</summary>
 
+- [**codetwin**](https://github.com/carlosferreyra/codetwin) — A code to diagram/documentation generator.
 - [**business-card**](https://github.com/carlosferreyra/business-card) — Interactive CLI business card available in both Python and TypeScript - run with uvx or npx
-- [**profilectl**](https://github.com/carlosferreyra/profilectl) — Cross-platform dotfiles automation with Rust
 
 </details>
 
 ## Currently building
 
-- 🔭 Working on: [wsr](https://github.com/ectorial/wsr) & [awesome-uvx](https://github.com/carlosferreyra/awesome-uvx)
+- 🔭 Working on: [wsr](https://github.com/ectorial/wsr) & [profilectl](https://github.com/carlosferreyra/profilectl)
 
 ## Toolkit
 
@@ -108,4 +108,4 @@ March 2021 - Sep 2021
 
 Open to opportunities in backend development, developer tooling, and automation. [Let's talk.](mailto:contact@carlosferreyra.com.ar)
 
-<sub>Last synced: 2026-12-20 21:39 UTC</sub>
+<sub>Last synced: 2026-12-21 05:45 UTC</sub>
