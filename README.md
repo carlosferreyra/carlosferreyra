@@ -44,7 +44,7 @@ Cross-platform dotfiles automation with Rust
 
 ## Currently building
 
-- 🔭 Working on: [wsr](https://github.com/ectorial/wsr) & [profilectl](https://github.com/carlosferreyra/profilectl)
+- 🔭 Working on: [awesome-uvx](https://github.com/carlosferreyra/awesome-uvx) & [wsr](https://github.com/ectorial/wsr)
 
 ## Toolkit
 
@@ -108,4 +108,4 @@ March 2021 - Sep 2021
 
 Open to opportunities in backend development, developer tooling, and automation. [Let's talk.](mailto:contact@carlosferreyra.com.ar)
 
-<sub>Last synced: 2026-12-21 05:45 UTC</sub>
+<sub>Last synced: 2026-12-21 15:30 UTC</sub>
