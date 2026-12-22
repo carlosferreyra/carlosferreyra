@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22T14:08:05Z",
+  "generatedAt": "2026-12-22T23:11:10Z",
   "projects": [
     {
       "demo": "",
-      "description": "Interactive CLI business card available in both Python and TypeScript - run with uvx or npx",
+      "description": "Interactive CLI business card written in Rust - run with uvx or npx",
       "name": "business-card",
       "nameWithOwner": "carlosferreyra/business-card",
       "owner": "carlosferreyra",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-11-10T18:54:01Z",
+      "pushedAt": "2026-12-22T21:48:39Z",
       "stars": 0,
       "tags": [
         "business-card",
@@ -18,7 +18,7 @@
         "resume"
       ],
       "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/business-card",
-      "updatedAt": "2026-11-06T02:58:03Z",
+      "updatedAt": "2026-12-22T23:08:31Z",
       "url": "https://github.com/carlosferreyra/business-card"
     },
     {
@@ -28,7 +28,7 @@
       "nameWithOwner": "carlosferreyra/awesome-uvx",
       "owner": "carlosferreyra",
       "primaryLanguage": "Python",
-      "pushedAt": "2026-12-22T13:25:23Z",
+      "pushedAt": "2026-12-22T16:02:27Z",
       "stars": 9,
       "tags": [
         "awesome",
@@ -48,7 +48,7 @@
       "nameWithOwner": "ectorial/wsr",
       "owner": "ectorial",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-22T13:13:20Z",
+      "pushedAt": "2026-12-22T17:55:23Z",
       "stars": 7,
       "tags": [
         "portfolio",
@@ -117,24 +117,24 @@
   "topic": "portfolio",
   "workingOn": [
     {
-      "demo": "https://carlosferreyra.github.io/awesome-uvx/",
-      "description": "A curated collection of Python CLI tools available via uvx or pipx.",
-      "name": "awesome-uvx",
-      "nameWithOwner": "carlosferreyra/awesome-uvx",
+      "demo": "",
+      "description": "Interactive CLI business card written in Rust - run with uvx or npx",
+      "name": "business-card",
+      "nameWithOwner": "carlosferreyra/business-card",
       "owner": "carlosferreyra",
-      "primaryLanguage": "Python",
-      "pushedAt": "2026-12-22T13:25:23Z",
-      "stars": 9,
+      "primaryLanguage": "Rust",
+      "pushedAt": "2026-12-22T21:48:39Z",
+      "stars": 0,
       "tags": [
-        "awesome",
-        "awesome-list",
-        "awesome-lists",
-        "awesome-readme",
-        "portfolio"
+        "business-card",
+        "card",
+        "portfolio",
+        "profile",
+        "resume"
       ],
-      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/awesome-uvx",
-      "updatedAt": "2026-12-09T19:16:01Z",
-      "url": "https://github.com/carlosferreyra/awesome-uvx"
+      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/business-card",
+      "updatedAt": "2026-12-22T23:08:31Z",
+      "url": "https://github.com/carlosferreyra/business-card"
     },
     {
       "demo": "https://ectorial.github.io/wsr/",
@@ -143,7 +143,7 @@
       "nameWithOwner": "ectorial/wsr",
       "owner": "ectorial",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-22T13:13:20Z",
+      "pushedAt": "2026-12-22T17:55:23Z",
       "stars": 7,
       "tags": [
         "portfolio",

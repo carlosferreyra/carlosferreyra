@@ -10,7 +10,7 @@ I build command-line tools and automate development and infrastructure workflows
 
 ### [business-card](https://github.com/carlosferreyra/business-card)
 
-Interactive CLI business card available in both Python and TypeScript - run with uvx or npx
+Interactive CLI business card written in Rust - run with uvx or npx
 
 **Rust** · `business-card` · `card` · `profile` · `resume` · [Source](https://github.com/carlosferreyra/business-card)
 
@@ -28,7 +28,7 @@ A pre-alpha local CI runner scaffold; workflow execution and sandboxing are plan
 
 ## Currently building
 
-- 🔭 Working on: [awesome-uvx](https://github.com/carlosferreyra/awesome-uvx) & [wsr](https://github.com/ectorial/wsr)
+- 🔭 Working on: [business-card](https://github.com/carlosferreyra/business-card) & [wsr](https://github.com/ectorial/wsr)
 
 ## Technical focus
 
@@ -90,7 +90,7 @@ March 2021 - Sep 2021
 <details>
 <summary>GitHub activity & languages</summary>
 
-2634 public contributions in the last year.
+2649 public contributions in the last year.
 
 <img src="assets/github-languages.svg" alt="carlosferreyra top languages" width="100%">
 
@@ -100,4 +100,4 @@ March 2021 - Sep 2021
 
 Open to opportunities in developer tooling, infrastructure automation, and backend development. [Let's talk.](mailto:contact@carlosferreyra.com.ar)
 
-<sub>Last synced: 2026-12-22 23:06 UTC</sub>
+<sub>Last synced: 2026-12-22 23:11 UTC</sub>
