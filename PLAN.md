@@ -23,6 +23,21 @@ https://raw.githubusercontent.com/carlosferreyra/carlosferreyra/main/resume.json
 The business-card consumer should resolve the exact `business-card` label and must not assume that
 `default` content is inherited.
 
+## Consumer-contract decisions
+
+1. **Keep `business-card` dedicated.** It is the external CLI consumer's exact profile and targets
+   only `business-card`. Its content may overlap other profiles where the content is genuinely
+   shared, but `cli` must not acquire labels solely for that consumer.
+2. **Keep the inherited location.** `business-card` has no personal-information override, so it
+   resolves to the shared location, Argentina. No USA override is justified by the catalog.
+3. **Make section contracts explicit.** `resume.schema.json` defines every field consumed by the
+   website, README, Typst, RxResume, and business card; `resume validate` runs that schema before
+   resolving or generating outputs.
+4. **Validate consumer-visible ambiguity.** Link IDs must be unique within each resolved profile,
+   while unknown labels remain invalid everywhere, including nested highlights. A broad rule that
+   maps every target to a matching profile label is intentionally not imposed: multiple profiles
+   legitimately share `pdf` and `rxresume`, and `archive` intentionally targets nothing.
+
 ## Commands
 
 ```bash
