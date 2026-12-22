@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:40:13Z",
+  "generatedAt": "2026-12-22T14:08:05Z",
   "projects": [
     {
       "demo": "https://carlosferreyra.github.io/awesome-uvx/",
@@ -8,7 +8,7 @@
       "nameWithOwner": "carlosferreyra/awesome-uvx",
       "owner": "carlosferreyra",
       "primaryLanguage": "Python",
-      "pushedAt": "2026-12-21T14:47:21Z",
+      "pushedAt": "2026-12-22T13:25:23Z",
       "stars": 9,
       "tags": [
         "awesome",
@@ -28,7 +28,7 @@
       "nameWithOwner": "ectorial/wsr",
       "owner": "ectorial",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-21T19:56:17Z",
+      "pushedAt": "2026-12-22T13:13:20Z",
       "stars": 7,
       "tags": [
         "portfolio",
@@ -66,7 +66,7 @@
       "nameWithOwner": "carlosferreyra/profilectl",
       "owner": "carlosferreyra",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-21T02:41:33Z",
+      "pushedAt": "2026-12-22T05:46:51Z",
       "stars": 0,
       "tags": [
         "portfolio",
@@ -117,30 +117,13 @@
   "topic": "portfolio",
   "workingOn": [
     {
-      "demo": "https://ectorial.github.io/wsr/",
-      "description": "A pre-alpha local CI runner scaffold; workflow execution and sandboxing are planned",
-      "name": "wsr",
-      "nameWithOwner": "ectorial/wsr",
-      "owner": "ectorial",
-      "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-21T19:56:17Z",
-      "stars": 7,
-      "tags": [
-        "portfolio",
-        "wip"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/portfolio/ectorial/wsr",
-      "updatedAt": "2026-11-07T21:51:17Z",
-      "url": "https://github.com/ectorial/wsr"
-    },
-    {
       "demo": "https://carlosferreyra.github.io/awesome-uvx/",
       "description": "A curated collection of Python CLI tools available via uvx or pipx.",
       "name": "awesome-uvx",
       "nameWithOwner": "carlosferreyra/awesome-uvx",
       "owner": "carlosferreyra",
       "primaryLanguage": "Python",
-      "pushedAt": "2026-12-21T14:47:21Z",
+      "pushedAt": "2026-12-22T13:25:23Z",
       "stars": 9,
       "tags": [
         "awesome",
@@ -152,6 +135,23 @@
       "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/awesome-uvx",
       "updatedAt": "2026-12-09T19:16:01Z",
       "url": "https://github.com/carlosferreyra/awesome-uvx"
+    },
+    {
+      "demo": "https://ectorial.github.io/wsr/",
+      "description": "A pre-alpha local CI runner scaffold; workflow execution and sandboxing are planned",
+      "name": "wsr",
+      "nameWithOwner": "ectorial/wsr",
+      "owner": "ectorial",
+      "primaryLanguage": "Rust",
+      "pushedAt": "2026-12-22T13:13:20Z",
+      "stars": 7,
+      "tags": [
+        "portfolio",
+        "wip"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/portfolio/ectorial/wsr",
+      "updatedAt": "2026-11-07T21:51:17Z",
+      "url": "https://github.com/ectorial/wsr"
     }
   ]
 }
