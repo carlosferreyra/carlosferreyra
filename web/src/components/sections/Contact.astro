@@ -2,16 +2,17 @@
 import Button from '~/components/Button.astro';
 import Section from '~/components/Section.astro';
 import { t, type Locale } from '~/i18n';
-import { linkById, resume } from '~/lib/resume';
+import { getResume } from '~/lib/resume';
 
 interface Props {
 	locale: Locale;
 }
 const { locale } = Astro.props;
+const resume = getResume(locale);
 const dict = t(locale);
 
-const email = linkById('email');
-const linkedin = linkById('linkedin');
+const email = resume.links.find((link) => link.id === 'email');
+const linkedin = resume.links.find((link) => link.id === 'linkedin');
 ---
 
 <Section id="contact" eyebrow="06" title={dict.sections.contact}>

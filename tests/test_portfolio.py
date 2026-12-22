@@ -5,10 +5,11 @@ import unittest
 import tempfile
 import json
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-from resume.portfolio import eligible, snapshot, stable_generated_at
+from resume.portfolio import eligible, snapshot, stable_generated_at, write_snapshot
 
 
 def repo(
@@ -104,6 +105,17 @@ class PortfolioSnapshotTests(unittest.TestCase):
             stable = stable_generated_at(next_data, path)
 
         self.assertEqual(stable["generatedAt"], "2026-01-01T00:00:00Z")
+
+    def test_empty_search_keeps_the_existing_snapshot(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "github-portfolio.json"
+            before = json.dumps(snapshot([repo("kept")], "portfolio", 2, "2026-01-01T00:00:00Z"))
+            path.write_text(before)
+            with patch.dict("os.environ", {"GITHUB_TOKEN": "x"}), patch(
+                "resume.portfolio.fetch_projects", return_value=[]
+            ), self.assertRaises(SystemExit):
+                write_snapshot(path)
+            self.assertEqual(path.read_text(), before)
 
 
 if __name__ == "__main__":

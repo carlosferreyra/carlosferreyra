@@ -12,6 +12,7 @@ export type Dictionary = {
 	hero: {
 		prompt: string;
 		tagline: string;
+		summary: string;
 		cta: { projects: string; contact: string };
 	};
 	sections: {
@@ -22,6 +23,7 @@ export type Dictionary = {
 		certifications: string;
 		contact: string;
 	};
+	about: { location: string; education: string };
 	projects: {
 		viewCode: string;
 		viewDemo: string;
@@ -35,6 +37,8 @@ export type Dictionary = {
 		rights: string;
 	};
 	meta: {
+		skipToContent: string;
+		menu: string;
 		langLabel: string;
 		langSwitchTitle: string;
 		theme: {

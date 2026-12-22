@@ -37,6 +37,10 @@ jobs:
         working-directory: web
         run: bun install --frozen-lockfile
 
+      - name: Test
+        working-directory: web
+        run: bun test
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 

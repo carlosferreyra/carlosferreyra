@@ -1,16 +1,17 @@
 ---
 import Section from '~/components/Section.astro';
 import { t, type Locale } from '~/i18n';
-import { resume } from '~/lib/resume';
+import { getResume } from '~/lib/resume';
 
 interface Props {
 	locale: Locale;
 }
 const { locale } = Astro.props;
+const resume = getResume(locale);
 const dict = t(locale);
 ---
 
-<Section id="experience" eyebrow="03" title={dict.sections.experience}>
+<Section id="experience" eyebrow="04" title={dict.sections.experience}>
 	<ol class="space-y-8 border-l border-border-muted pl-6">
 		{resume.experience.map((exp) => (
 			<li class="relative">
