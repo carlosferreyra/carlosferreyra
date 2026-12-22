@@ -1,51 +1,67 @@
-<div align="center">
-
 # {{ info.name }}
 
 **{{ info.title }} · {{ readme.tagline | join(' · ') }}**
 
 {{ readme.summary }}
 
-[Portfolio]({{ links.portfolio }}) · [LinkedIn]({{ links.linkedin }}) · [Email]({{ links.email }}) · {% for link in resume_links %}[{{ link.label }}]({{ link.path }}){% if not loop.last %} / {% endif %}{% endfor %}
+[Portfolio]({{ links.portfolio }}) · [Email]({{ links.email }}) · [LinkedIn]({{ links.linkedin }}){% for link in resume_links %} · [{{ link.label }}]({{ link.path }}){% endfor %}
 
 
-</div>
-
----
-
-## Selected projects
+{% if projects %}
+## Featured projects
 
 {% for project in projects[:readme.featuredProjectLimit] %}
 ### [{{ project.name }}]({{ project.url }})
 
+{% if project.description %}
 {{ project.description }}
 
-{% if project.primaryLanguage %}`{{ project.primaryLanguage }}` · {% endif %}[Source]({{ project.url }}){% if project.demo %} · [Website]({{ project.demo }}){% endif %}
+{% endif %}
+{% if project.primaryLanguage %}**{{ project.primaryLanguage }}** · {% endif %}
+{% for tag in project.tags if tag != portfolio_topic %}`{{ tag }}` · {% endfor %}
+[Source]({{ project.url }}){% if project.demo %} · [Website]({{ project.demo }}){% endif %}
+
 
 {% endfor %}
+{% endif %}
+{% if working_on_markdown %}
+## Currently building
+
+{{ working_on_markdown }}
+
+{% endif %}
+{% if technical_focus %}
+## Technical focus
+
+{% for group in technical_focus %}
+- **{{ group.category }}:** {{ group['items'] | join(' · ') }}
+{% endfor %}
+
+{% endif %}
+{% if featured_certifications %}
+## Cloud & data credentials
+
+{% for cert in featured_certifications %}
+- [{{ cert.name }}]({{ cert.url }}) · {{ cert.year }}
+{% endfor %}
+
+{% endif %}
+## More
+
 {% if projects | length > readme.featuredProjectLimit %}
 <details>
 <summary>More projects</summary>
 
 {% for project in projects[readme.featuredProjectLimit:] %}
-- [**{{ project.name }}**]({{ project.url }}) — {{ project.description }}
+- [**{{ project.name }}**]({{ project.url }}){% if project.description %} — {{ project.description }}{% endif %}
+
 {% endfor %}
 
 </details>
+
 {% endif %}
-
-## Currently building
-
-{% if working_on_markdown %}{{ working_on_markdown }}
-{% endif %}
-
-## Toolkit
-
-{% for group in skills %}
-- **{{ group.category }}:** {{ group['items'] | join(' · ') }}
-{% endfor %}
-
-## Experience highlights
+<details>
+<summary>Experience</summary>
 
 {% for job in experience %}
 **{{ job.title }} · {{ job.company }}**<br>
@@ -56,10 +72,10 @@
 {% endfor %}
 
 {% endfor %}
-<details>
-<summary>Education & certifications</summary>
+</details>
 
-### Education
+<details>
+<summary>Education & additional credentials</summary>
 
 {% for edu in education %}
 **{{ edu.degree }}** · {{ edu.institution }}, {{ edu.location }}<br>
@@ -68,32 +84,29 @@
 {% for highlight in edu.highlights %}
 - {{ highlight }}
 {% endfor %}
+
+{% endfor %}
+{% if other_certifications %}
+**Additional credentials**
+
+{% for cert in other_certifications %}
+- [{{ cert.name }}]({{ cert.url }}) · {{ cert.year }}
 {% endfor %}
 
-### Certifications
-
-{% for cert in certifications %}
-- [{{ cert.name }} · {{ cert.year }}]({{ cert.url }})
-{% endfor %}
-
+{% endif %}
 </details>
 
 {% if github_stats %}
 <details>
 <summary>GitHub activity & languages</summary>
 
-<p align="center">
-  <img src="assets/github-stats.svg" alt="{{ github }} GitHub stats" width="49%" />
-  <img src="assets/github-languages.svg" alt="{{ github }} top languages" width="49%" />
-</p>
+{{ github_stats.summary.publicContributions }} public contributions in the last year.
 
-<p align="center">
-  <img src="assets/github-activity.svg" alt="{{ github }} contribution activity" width="98%" />
-</p>
+<img src="assets/github-languages.svg" alt="{{ github }} top languages" width="100%">
 
 </details>
-{% endif %}
 
+{% endif %}
 ---
 
 {{ readme.availability }} [{{ readme.contactLabel }}]({{ links.email }})

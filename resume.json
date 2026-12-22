@@ -1100,24 +1100,24 @@
   ],
   "readme": {
     "tagline": [
-      "Backend services",
-      "Developer tools",
-      "Automation"
+      "Rust & Python",
+      "CLIs",
+      "Infrastructure automation"
     ],
-    "summary": "I build APIs, automate workflows, and work with data using Python and Rust.",
-    "availability": "Open to opportunities in backend development, developer tooling, and automation.",
+    "summary": "I build command-line tools and automate development and infrastructure workflows with Rust and Python.",
+    "availability": "Open to opportunities in developer tooling, infrastructure automation, and backend development.",
     "contactLabel": "Let's talk.",
     "resumeProfiles": [
       {
         "profile": "default",
-        "label": "Résumé · EN"
+        "label": "CV (EN)"
       },
       {
         "profile": "espanol",
-        "label": "ES"
+        "label": "CV (ES)"
       }
     ],
-    "featuredProjectLimit": 4,
+    "featuredProjectLimit": 3,
     "experienceHighlightLimit": 2
   }
 }
