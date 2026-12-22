@@ -1,6 +1,6 @@
 ---
 import { localePath, t, type Locale } from '~/i18n';
-import { resume } from '~/lib/resume';
+import { getResume } from '~/lib/resume';
 import LanguageToggle from './LanguageToggle.astro';
 import ThemePicker from './ThemePicker.astro';
 
@@ -9,13 +9,14 @@ interface Props {
 }
 
 const { locale } = Astro.props;
+const resume = getResume(locale);
 const dict = t(locale);
 
 const navItems = [
+	{ id: 'projects', label: dict.nav.projects },
 	{ id: 'about', label: dict.nav.about },
 	{ id: 'skills', label: dict.nav.skills },
 	{ id: 'experience', label: dict.nav.experience },
-	{ id: 'projects', label: dict.nav.projects },
 	{ id: 'certifications', label: dict.nav.certifications },
 	{ id: 'contact', label: dict.nav.contact },
 ] as const;
@@ -52,7 +53,7 @@ const home = localePath(locale);
 				type="button"
 				id="mobile-nav-toggle"
 				class="md:hidden inline-flex items-center justify-center w-9 h-9 border border-border text-fg-muted"
-				aria-label="Open menu"
+				aria-label={dict.meta.menu}
 				aria-expanded="false"
 				aria-controls="mobile-nav"
 			>

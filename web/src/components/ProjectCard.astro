@@ -1,6 +1,6 @@
 ---
 import { t, type Locale } from '~/i18n';
-import type { Project } from '~/lib/resume';
+import { portfolioTopic, type Project } from '~/lib/resume';
 
 interface Props {
 	project: Project;
@@ -14,7 +14,7 @@ const dict = t(locale);
 <article class="group border border-border-muted bg-elev hover:border-accent transition-colors flex flex-col overflow-hidden">
 	{project.thumbnail ? (
 		<a
-			href={project.demo ?? project.url ?? '#'}
+			href={project.demo || project.url || '#'}
 			target={project.demo || project.url ? '_blank' : undefined}
 			rel="noopener noreferrer"
 			class="block aspect-video bg-inset border-b border-border-muted overflow-hidden"
@@ -44,7 +44,7 @@ const dict = t(locale);
 		{project.tags && project.tags.length > 0 && (
 			<ul class="flex flex-wrap gap-1.5 mb-4">
 				{project.tags
-					.filter((tag) => tag !== 'all')
+					.filter((tag) => tag !== portfolioTopic)
 					.map((tag) => (
 						<li class="font-mono text-[10px] uppercase tracking-wider text-fg-subtle px-1.5 py-0.5 border border-border-muted">
 							{tag}

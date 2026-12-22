@@ -2,7 +2,7 @@
 
 Personal portfolio at [carlosferreyra.com.ar](https://carlosferreyra.com.ar).
 
-Astro 5 + Tailwind 4 + TypeScript, static output, **[Bun](https://bun.sh) as the
+Astro 7 + Tailwind 4 + TypeScript, static output, **[Bun](https://bun.sh) as the
 default runtime / package manager**. Content is sourced from the canonical
 [`../resume.json`](../resume.json) contract. Angular-ready — see
 [`docs/adding-angular.md`](docs/adding-angular.md).
@@ -12,7 +12,7 @@ default runtime / package manager**. Content is sourced from the canonical
 | Concern     | Choice                                                              |
 | ----------- | ------------------------------------------------------------------- |
 | Runtime / PM | [Bun](https://bun.sh) ≥ 1.2 — committed `bun.lock`, pinned via `packageManager` |
-| Framework   | [Astro 5](https://astro.build/) (zero JS by default, SSG)           |
+| Framework   | [Astro 7](https://astro.build/) (zero JS by default, SSG)           |
 | Styles      | [Tailwind CSS 4](https://tailwindcss.com/) via `@tailwindcss/vite`  |
 | Language    | TypeScript (strict)                                                 |
 | i18n        | Astro's built-in i18n routing (`en` default, `/es/` Spanish)        |
@@ -21,7 +21,7 @@ default runtime / package manager**. Content is sourced from the canonical
 ## Prerequisites
 
 - [Bun](https://bun.sh) ≥ 1.2 — install with `curl -fsSL https://bun.sh/install | bash`
-- Node 20+ is **only** needed if you fall back to npm (see below). Bun ships its own runtime,
+- Node 22.23+ is **only** needed if you fall back to npm (see below). Bun ships its own runtime,
   but a couple of upstream tools (e.g. `astro check`'s language server) still expect a Node-compatible env, which Bun provides transparently.
 
 ## Local development
@@ -115,15 +115,10 @@ to `astro.config.mjs#i18n.locales`, and create `src/pages/fr/index.astro`.
 
 ## Data source
 
-Imported at build time from `../resume.json`. The site resolves records carrying the exact
-`default` label:
-
-```ts
-// web/src/lib/resume.ts
-import catalog from '../../../resume.json';
-
-const skills = catalog.skills.filter((item) => item.labels.includes('default'));
-```
+Imported at build time from `../resume.json`. `getResume(locale)` in
+`src/lib/resume.ts` selects records carrying the exact profile label: `default` for `/en/` and
+`espanol` for `/es/`. Projects come from `../data/github-portfolio.json`, already ranked by the
+snapshot generator.
 
 Edit `resume.json` directly and run `uv run scripts/resume check` before committing.
 
@@ -145,9 +140,8 @@ manually from the GitHub Actions page.
 ```bash
 bun run typecheck     # astro check
 bun run build         # also runs astro check
+bun test              # unit tests, also run before each deploy
 ```
-
-No test runner is wired yet; `astro check` covers the static surface.
 
 ## Adding Angular components
 

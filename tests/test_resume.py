@@ -22,7 +22,12 @@ class ResumeCatalogTests(unittest.TestCase):
     def test_exact_selection_does_not_inherit_default(self) -> None:
         catalog = copy.deepcopy(self.catalog)
         catalog["projects"].append(
-            {"name": "Default only", "description": "", "labels": ["default"]}
+            {
+                "name": "Default only",
+                "description": "A project selected only by the default profile.",
+                "url": "https://example.com/default-only",
+                "labels": ["default"],
+            }
         )
         names = [project["name"] for project in resolve_profile(catalog, "backend")["projects"]]
         self.assertNotIn("Default only", names)
@@ -71,6 +76,55 @@ class ResumeCatalogTests(unittest.TestCase):
     def test_target_selection(self) -> None:
         self.assertNotIn("business-card", profiles_for_target(self.catalog, "pdf"))
         self.assertEqual(profiles_for_target(self.catalog, "business-card"), ["business-card"])
+
+    def test_business_card_profile_is_dedicated_and_inherits_shared_location(self) -> None:
+        business_card = resolve_profile(self.catalog, "business-card")
+        self.assertEqual(business_card["targets"], ["business-card"])
+        self.assertEqual(business_card["personalInfo"]["location"], self.catalog["personalInfo"]["location"])
+        self.assertTrue(business_card["skills"])
+
+    def test_schema_requires_consumer_fields_for_every_labeled_section(self) -> None:
+        required_fields = {
+            "links": ("id", "label", "url"),
+            "skills": ("category", "items"),
+            "experience": ("title", "company", "period", "highlights"),
+            "education": ("degree", "institution", "location", "period", "highlights"),
+            "certifications": ("name", "url", "year"),
+            "projects": ("name", "description", "url"),
+            "languages": ("language", "fluency"),
+            "interests": ("name", "items"),
+        }
+        for section, fields in required_fields.items():
+            for field in fields:
+                with self.subTest(section=section, field=field):
+                    catalog = copy.deepcopy(self.catalog)
+                    catalog[section][0].pop(field)
+                    with self.assertRaises(ResumeValidationError):
+                        validate(catalog)
+
+    def test_schema_preserves_optional_experience_location(self) -> None:
+        catalog = copy.deepcopy(self.catalog)
+        catalog["experience"][0].pop("location")
+        validate(catalog)
+
+    def test_rejects_duplicate_link_ids_in_one_resolved_profile(self) -> None:
+        catalog = copy.deepcopy(self.catalog)
+        catalog["links"].append(
+            {
+                "id": "github",
+                "label": "Duplicate GitHub",
+                "url": "https://github.com/example",
+                "labels": ["default"],
+            }
+        )
+        with self.assertRaisesRegex(ResumeValidationError, "duplicates a link selected by profile 'default'"):
+            validate(catalog)
+
+    def test_rejects_unknown_nested_highlight_label(self) -> None:
+        catalog = copy.deepcopy(self.catalog)
+        catalog["experience"][0]["highlights"][0]["labels"] = ["unknown-profile"]
+        with self.assertRaisesRegex(ResumeValidationError, "references undeclared profiles"):
+            validate(catalog)
 
     def test_profile_personal_info_overrides_shared_identity(self) -> None:
         hospitality = resolve_profile(self.catalog, "hospitality")

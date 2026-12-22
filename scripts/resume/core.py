@@ -4,10 +4,14 @@ from __future__ import annotations
 
 import copy
 import json
+from functools import lru_cache
 from pathlib import Path
+
+from jsonschema import Draft202012Validator
 
 ROOT = Path(__file__).resolve().parents[2]
 RESUME = ROOT / "resume.json"
+SCHEMA = ROOT / "resume.schema.json"
 SECTIONS = (
     "links",
     "skills",
@@ -30,8 +34,23 @@ def load_catalog(path: Path = RESUME) -> dict:
     return json.loads(path.read_text())
 
 
+@lru_cache
+def schema_validator() -> Draft202012Validator:
+    return Draft202012Validator(json.loads(SCHEMA.read_text()))
+
+
+def schema_errors(catalog: object) -> list[str]:
+    return [
+        f"{error.json_path}: {error.message}"
+        for error in sorted(schema_validator().iter_errors(catalog), key=lambda error: error.json_path)
+    ]
+
+
 def validate(catalog: dict) -> None:
-    errors: list[str] = []
+    errors = schema_errors(catalog)
+    if not isinstance(catalog, dict):
+        raise ResumeValidationError("\n".join(f"- {error}" for error in errors))
+
     profiles = catalog.get("profiles")
     if not isinstance(profiles, dict) or not profiles:
         errors.append("profiles must be a non-empty object")
@@ -74,6 +93,8 @@ def validate(catalog: dict) -> None:
                             highlight, f"{section}[{index}].highlights[{hi}]", declared, errors
                         )
 
+    _validate_unique_link_ids(catalog, declared, errors)
+
     info = catalog.get("personalInfo")
     if not isinstance(info, dict) or not all(info.get(k) for k in ("name", "email", "location")):
         errors.append("personalInfo requires name, email, and location")
@@ -92,6 +113,25 @@ def _validate_labels(item: object, path: str, declared: set[str], errors: list[s
     unknown = set(labels) - declared
     if unknown:
         errors.append(f"{path}.labels references undeclared profiles: {', '.join(sorted(unknown))}")
+
+
+def _validate_unique_link_ids(catalog: dict, profiles: set[str], errors: list[str]) -> None:
+    links = catalog.get("links", [])
+    if not isinstance(links, list):
+        return
+    for profile in sorted(profiles):
+        seen: set[str] = set()
+        for index, link in enumerate(links):
+            if not isinstance(link, dict) or profile not in link.get("labels", []):
+                continue
+            link_id = link.get("id")
+            if not isinstance(link_id, str):
+                continue
+            if link_id in seen:
+                errors.append(
+                    f"links[{index}].id '{link_id}' duplicates a link selected by profile '{profile}'"
+                )
+            seen.add(link_id)
 
 
 def resolve_profile(catalog: dict, label: str = "default") -> dict:

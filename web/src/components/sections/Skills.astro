@@ -1,16 +1,17 @@
 ---
 import Section from '~/components/Section.astro';
 import { t, type Locale } from '~/i18n';
-import { resume } from '~/lib/resume';
+import { getResume } from '~/lib/resume';
 
 interface Props {
 	locale: Locale;
 }
 const { locale } = Astro.props;
+const resume = getResume(locale);
 const dict = t(locale);
 ---
 
-<Section id="skills" eyebrow="02" title={dict.sections.skills}>
+<Section id="skills" eyebrow="03" title={dict.sections.skills}>
 	<ul class="grid md:grid-cols-2 gap-4">
 		{resume.skills.map((group) => (
 			<li class="border border-border-muted bg-elev p-5 hover:border-accent transition-colors">

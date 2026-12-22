@@ -1,3 +1,4 @@
+import catalog from '../../../resume.json';
 import type { Dictionary } from './types';
 
 export const en: Dictionary = {
@@ -11,7 +12,8 @@ export const en: Dictionary = {
 	},
 	hero: {
 		prompt: 'whoami',
-		tagline: 'Backend · Data · DevOps',
+		tagline: catalog.readme.tagline.join(' · '),
+		summary: catalog.readme.summary,
 		cta: {
 			projects: 'View projects',
 			contact: 'Get in touch',
@@ -25,6 +27,7 @@ export const en: Dictionary = {
 		certifications: 'Certifications',
 		contact: 'Contact',
 	},
+	about: { location: 'location', education: 'education' },
 	projects: {
 		viewCode: 'Code',
 		viewDemo: 'Demo',
@@ -39,6 +42,8 @@ export const en: Dictionary = {
 		rights: 'All rights reserved.',
 	},
 	meta: {
+		skipToContent: 'Skip to content',
+		menu: 'Menu',
 		langLabel: 'ES',
 		langSwitchTitle: 'Cambiar a Español',
 		theme: {

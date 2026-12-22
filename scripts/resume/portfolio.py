@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -15,6 +16,11 @@ from .core import ROOT
 
 CONFIG = ROOT / "data" / "portfolio-config.json"
 SNAPSHOT = ROOT / "data" / "github-portfolio.json"
+LANGUAGE_PREFERENCE = ("Rust", "Python")
+TOOLING_TERMS = {
+    "automate", "automation", "ci", "cli", "compiler", "devops", "generator", "infrastructure",
+    "linter", "runner", "terminal", "tool", "tooling", "tools", "tui",
+}
 
 QUERY = """
 query($search: String!, $first: Int!) {
@@ -84,12 +90,33 @@ def sort_projects(projects: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return sorted(projects, key=lambda repo: (repo["stars"], repo["pushedAt"], repo["nameWithOwner"]), reverse=True)
 
 
+def language_rank(language: str) -> int:
+    if language in LANGUAGE_PREFERENCE:
+        return LANGUAGE_PREFERENCE.index(language)
+    return len(LANGUAGE_PREFERENCE)
+
+
+def rank_projects(projects: list[dict]) -> list[dict]:
+    """Put tooling first, then finished work over `wip` topics, then preferred languages.
+
+    Uses only GitHub topics, description, and language.
+
+    Ties, including repos with no matching metadata, keep the incoming stars/recency order.
+    """
+    def key(project: dict) -> tuple[bool, bool, int]:
+        text = " ".join([project["description"], *project["tags"]])
+        words = set(re.findall(r"[a-z0-9]+", text.lower()))
+        return not words & TOOLING_TERMS, "wip" in project["tags"], language_rank(project["primaryLanguage"])
+
+    return sorted(projects, key=key)
+
+
 def working_on(projects: list[dict[str, Any]], limit: int) -> list[dict[str, Any]]:
     return sorted(projects, key=lambda repo: (repo["pushedAt"], repo["nameWithOwner"]), reverse=True)[:limit]
 
 
 def snapshot(projects: list[dict[str, Any]], topic: str, limit: int, generated_at: str) -> dict[str, Any]:
-    ordered = sort_projects(projects)
+    ordered = rank_projects(sort_projects(projects))
     return {
         "generatedAt": generated_at,
         "topic": topic,
@@ -147,9 +174,13 @@ def write_snapshot(out_path: Path = SNAPSHOT) -> Path:
     if not token:
         print("error: GITHUB_TOKEN or GH_TOKEN must be set", file=sys.stderr)
         raise SystemExit(1)
+    projects = fetch_projects(config, token)
+    if not projects and out_path.exists() and json.loads(out_path.read_text())["projects"]:
+        print(f"error: GitHub returned no projects; keeping {out_path.name}", file=sys.stderr)
+        raise SystemExit(1)
     data = stable_generated_at(
         snapshot(
-            fetch_projects(config, token),
+            projects,
             config["topic"],
             int(config.get("workingOnLimit", 2)),
             datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),

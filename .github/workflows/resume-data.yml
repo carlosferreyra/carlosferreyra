@@ -11,6 +11,10 @@ on:
       - 'scripts/resume/**'
   workflow_dispatch:
 
+concurrency:
+  group: profile-writes
+  queue: max
+
 permissions:
   contents: write
 
@@ -20,6 +24,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: main
 
       - uses: astral-sh/setup-uv@v8.0.0
 
@@ -34,15 +40,15 @@ jobs:
       - name: Validate and build resume outputs
         run: uv run scripts/resume build
 
+      - name: Commit generated README + PDFs
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          file_pattern: README.md resume/*.pdf
+          commit_message: 'chore: rebuild README and PDFs [skip ci]'
+
       - name: Push resolved resumes to rxresu.me
         env:
           RXRESUME_BASE_URL: https://rxresu.me/api/openapi
           RXRESUME_TOKEN: ${{ secrets.RXRESUME_TOKEN }}
           RXRESUME_USERNAME: ${{ vars.RXRESUME_USERNAME }}
         run: uv run scripts/resume rxresume --apply
-
-      - name: Commit generated README + PDFs
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          file_pattern: README.md resume/*.pdf
-          commit_message: 'chore: rebuild README and PDFs & push to rxresu.me [skip ci]'

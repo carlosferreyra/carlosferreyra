@@ -10,8 +10,8 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from resume.core import load_catalog
-from resume.portfolio import repo_from_node, snapshot
-from resume.readme import rank_projects, render_readme
+from resume.portfolio import rank_projects, repo_from_node, snapshot
+from resume.readme import render_readme
 
 
 def repo(name: str, *, description="", language=None, topics=(), homepage=None, stars=0) -> dict:
@@ -72,11 +72,12 @@ class ReadmeTests(unittest.TestCase):
         projects = [
             repo("popular-site", stars=99), repo("rust-game", language="Rust"),
             repo("py-tool", language="Python", topics=["developer-tools"]),
+            repo("wip-tool", language="Rust", topics=["cli", "wip"]),
             repo("rust-tool", language="Rust", description="A CLI for things"),
         ]
         self.assertEqual(
             [p["name"] for p in rank_projects(projects)],
-            ["rust-tool", "py-tool", "rust-game", "popular-site"],
+            ["rust-tool", "py-tool", "wip-tool", "rust-game", "popular-site"],
         )
         plain = [repo("first"), repo("second")]
         self.assertEqual(rank_projects(plain), plain)

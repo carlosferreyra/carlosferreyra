@@ -1,12 +1,13 @@
 ---
 import Section from '~/components/Section.astro';
 import { t, type Locale } from '~/i18n';
-import { resume } from '~/lib/resume';
+import { getResume } from '~/lib/resume';
 
 interface Props {
 	locale: Locale;
 }
 const { locale } = Astro.props;
+const resume = getResume(locale);
 const dict = t(locale);
 ---
 

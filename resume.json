@@ -16,7 +16,8 @@
         "devops",
         "marriott",
         "fullstack",
-        "business-card"
+        "business-card",
+        "espanol"
       ],
       "name": "Databricks Data Engineer Associate",
       "url": "https://credentials.databricks.com/profile/carlosferreyra/wallet",
@@ -28,7 +29,8 @@
         "backend",
         "marriott",
         "fullstack",
-        "business-card"
+        "business-card",
+        "espanol"
       ],
       "name": "SQL Advanced",
       "url": "https://www.kaggle.com/learn/certification/eduferreyraok/advanced-sql",
@@ -40,7 +42,8 @@
         "backend",
         "marriott",
         "fullstack",
-        "business-card"
+        "business-card",
+        "espanol"
       ],
       "name": "MongoDB - Database Administration",
       "url": "https://learn.mongodb.com/c/OE3lXL2WRfa33hpCBtCwEQ",
@@ -51,7 +54,8 @@
         "default",
         "backend",
         "fullstack",
-        "business-card"
+        "business-card",
+        "espanol"
       ],
       "name": "Oracle Next Education Program",
       "url": "https://app.aluracursos.com/program/certificate/4fd8c5a8-9a27-4d31-b4e5-0ddc4a739e51",
@@ -60,7 +64,8 @@
     {
       "labels": [
         "default",
-        "devops"
+        "devops",
+        "espanol"
       ],
       "name": "Amazon Cloud Practitioner Essentials",
       "url": "https://drive.google.com/file/d/1NqapZG2uenlclXVaJOKurjd5H_WZNHMW/view",
@@ -72,7 +77,8 @@
         "backend",
         "devops",
         "marriott",
-        "fullstack"
+        "fullstack",
+        "espanol"
       ],
       "name": "Google Associate Cloud Engineer",
       "url": "https://www.credly.com/badges/6347777b-1952-426b-95f0-daadbaccf8e0/linked_in_profile",
@@ -88,7 +94,7 @@
     },
     {
       "labels": [
-        "espanol"
+        "archive"
       ],
       "name": "MongoDB - DBA",
       "url": "https://learn.mongodb.com/c/OE3lXL2WRfa33hpCBtCwEQ",
@@ -96,7 +102,7 @@
     },
     {
       "labels": [
-        "espanol"
+        "archive"
       ],
       "name": "Programa Oracle Next Education",
       "url": "https://app.aluracursos.com/program/certificate/4fd8c5a8-9a27-4d31-b4e5-0ddc4a739e51",
@@ -104,7 +110,7 @@
     },
     {
       "labels": [
-        "espanol"
+        "archive"
       ],
       "name": "GCP: Associate Cloud Engineer",
       "url": "https://www.credly.com/badges/6347777b-1952-426b-95f0-daadbaccf8e0/linked_in_profile",
@@ -120,7 +126,7 @@
     },
     {
       "labels": [
-        "espanol"
+        "archive"
       ],
       "name": "Databricks: Lakehouse",
       "url": "https://credentials.databricks.com/bc486b63-4c79-4a11-8cb3-ff4b5dee1040",
@@ -157,9 +163,9 @@
       "period": "2015 - 2024"
     },
     {
-      "degree": "Ingenieria en Sistemas de Informacion",
+      "degree": "Ingeniería en Sistemas de Información",
       "highlights": [],
-      "institution": "Universidad Tecnologica Nacional",
+      "institution": "Universidad Tecnológica Nacional",
       "labels": [
         "espanol"
       ],
@@ -242,7 +248,6 @@
         },
         {
           "labels": [
-            "default",
             "backend",
             "devops",
             "fullstack",
@@ -309,7 +314,7 @@
       ],
       "location": "Argentina",
       "period": "March 2021 - Sep 2021",
-      "title": "Backend Engineer"
+      "title": "Software Engineer"
     },
     {
       "company": "UTN - FRRe",
@@ -318,27 +323,27 @@
           "labels": [
             "espanol"
           ],
-          "text": "Trabaje en un equipo de mas de 6 personas construyendo una plataforma ED que ayudo a automatizar tareas, optimizar procesos y maximizar la productividad."
+          "text": "Trabajé en un equipo de más de 6 personas construyendo una plataforma ED que ayudó a automatizar tareas, optimizar procesos y maximizar la productividad."
         },
         {
           "labels": [
             "espanol"
           ],
-          "text": "Disene e implemente una arquitectura de servidor escalable y flujos de trabajo automatizados para dar soporte a cientos de usuarios."
+          "text": "Diseñé e implementé una arquitectura de servidor escalable y flujos de trabajo automatizados para dar soporte a cientos de usuarios."
         },
         {
           "labels": [
             "espanol"
           ],
-          "text": "Disene e implemente una solucion de base de datos para interconectar servidores de la organizacion con el nuevo sistema, siguiendo normas de seguridad y calidad."
+          "text": "Diseñé e implementé una solución de base de datos para interconectar servidores de la organización con el nuevo sistema, siguiendo normas de seguridad y calidad."
         }
       ],
       "labels": [
         "espanol"
       ],
       "location": "Argentina",
-      "period": "2024-2025",
-      "title": "Backend Engineer"
+      "period": "Marzo 2024 - Dic 2024",
+      "title": "Software Engineer"
     },
     {
       "company": "Devlights S.R.L",
@@ -347,21 +352,21 @@
           "labels": [
             "espanol"
           ],
-          "text": "Implemente una API REST para automatizar la recopilacion de datos del cliente."
+          "text": "Implementé una API REST para automatizar la recopilación de datos del cliente."
         },
         {
           "labels": [
             "espanol"
           ],
-          "text": "Adquiri experiencia practica con Python, Git, Django y APIs web, aplicandolos a una aplicacion web."
+          "text": "Adquirí experiencia práctica con Python, Git, Django y APIs web, aplicándolos a una aplicación web."
         }
       ],
       "labels": [
         "espanol"
       ],
       "location": "Corrientes, Argentina",
-      "period": "2021-2022",
-      "title": "Python Developer"
+      "period": "Marzo 2021 - Sep 2021",
+      "title": "Software Engineer"
     },
     {
       "company": "El Toro - Viceroy Snowmass",
@@ -535,21 +540,21 @@
       "labels": [
         "espanol"
       ],
-      "language": "Espanol"
+      "language": "Español"
     },
     {
       "fluency": "C1",
       "labels": [
         "espanol"
       ],
-      "language": "Ingles"
+      "language": "Inglés"
     },
     {
       "fluency": "A1",
       "labels": [
         "espanol"
       ],
-      "language": "Portugues"
+      "language": "Portugués"
     }
   ],
   "links": [
@@ -750,7 +755,7 @@
     },
     "espanol": {
       "slug": "carlos-ferreyra-espanol",
-      "summary": "Desarrollador de software con experiencia en backend, bases de datos, automatizacion de procesos e infraestructura cloud. Enfocado en resolver problemas, disenar APIs y construir soluciones mantenibles.",
+      "summary": "Desarrollador de software con experiencia en backend, bases de datos, automatización de procesos e infraestructura cloud. Enfocado en resolver problemas, diseñar APIs y construir soluciones mantenibles.",
       "targets": [
         "pdf",
         "rxresume"
@@ -877,6 +882,19 @@
       ]
     },
     {
+      "category": "Lenguajes",
+      "items": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "Rust"
+      ],
+      "labels": [
+        "espanol"
+      ]
+    },
+    {
       "category": "Cloud",
       "items": [
         "GCP",
@@ -886,7 +904,8 @@
         "default",
         "backend",
         "devops",
-        "business-card"
+        "business-card",
+        "espanol"
       ]
     },
     {
@@ -904,6 +923,17 @@
       ]
     },
     {
+      "category": "Bases de datos",
+      "items": [
+        "MySQL",
+        "MongoDB",
+        "SQLite"
+      ],
+      "labels": [
+        "espanol"
+      ]
+    },
+    {
       "category": "DevOps & Infra",
       "items": [
         "Docker",
@@ -915,7 +945,8 @@
       "labels": [
         "default",
         "devops",
-        "business-card"
+        "business-card",
+        "espanol"
       ]
     },
     {
@@ -930,7 +961,8 @@
         "default",
         "backend",
         "fullstack",
-        "business-card"
+        "business-card",
+        "espanol"
       ]
     },
     {
@@ -945,6 +977,20 @@
       ],
       "labels": [
         "default"
+      ]
+    },
+    {
+      "category": "Operaciones de TI",
+      "items": [
+        "Automatización de procesos",
+        "Mapeo de flujos de trabajo",
+        "Fundamentos de DBA",
+        "Pipelines de CI/CD",
+        "Procesamiento de datos",
+        "Data lakehouse"
+      ],
+      "labels": [
+        "espanol"
       ]
     },
     {
@@ -1006,45 +1052,6 @@
       ],
       "labels": [
         "marriott"
-      ]
-    },
-    {
-      "category": "Backend",
-      "items": [
-        "Python",
-        "Django REST Framework",
-        "FastAPI",
-        "Java",
-        "Spring"
-      ],
-      "labels": [
-        "espanol"
-      ]
-    },
-    {
-      "category": "Datos",
-      "items": [
-        "MySQL",
-        "PostgreSQL",
-        "MongoDB",
-        "DBA fundamentals",
-        "Data lakehouse"
-      ],
-      "labels": [
-        "espanol"
-      ]
-    },
-    {
-      "category": "Cloud & DevOps",
-      "items": [
-        "GCP",
-        "AWS",
-        "GitHub Actions",
-        "CI/CD",
-        "Terraform/Pulumi"
-      ],
-      "labels": [
-        "espanol"
       ]
     },
     {
