@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:05:59Z",
+  "generatedAt": "2026-12-23T13:54:01Z",
   "projects": [
     {
       "demo": "",
@@ -8,7 +8,7 @@
       "nameWithOwner": "carlosferreyra/business-card",
       "owner": "carlosferreyra",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-23T00:10:05Z",
+      "pushedAt": "2026-12-23T10:44:27Z",
       "stars": 0,
       "tags": [
         "business-card",
@@ -28,7 +28,7 @@
       "nameWithOwner": "carlosferreyra/awesome-uvx",
       "owner": "carlosferreyra",
       "primaryLanguage": "Python",
-      "pushedAt": "2026-12-22T16:02:27Z",
+      "pushedAt": "2026-12-23T11:33:30Z",
       "stars": 9,
       "tags": [
         "awesome",
@@ -65,7 +65,7 @@
       "nameWithOwner": "carlosferreyra/profilectl",
       "owner": "carlosferreyra",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-22T05:46:51Z",
+      "pushedAt": "2026-12-23T10:45:35Z",
       "stars": 0,
       "tags": [
         "portfolio",
@@ -117,41 +117,41 @@
   "topic": "portfolio",
   "workingOn": [
     {
-      "demo": "",
-      "description": "Interactive CLI business card written in Rust - run with uvx or npx",
-      "name": "business-card",
-      "nameWithOwner": "carlosferreyra/business-card",
+      "demo": "https://carlosferreyra.github.io/awesome-uvx/",
+      "description": "A curated collection of Python CLI tools available via uvx or pipx.",
+      "name": "awesome-uvx",
+      "nameWithOwner": "carlosferreyra/awesome-uvx",
       "owner": "carlosferreyra",
-      "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-23T00:10:05Z",
-      "stars": 0,
+      "primaryLanguage": "Python",
+      "pushedAt": "2026-12-23T11:33:30Z",
+      "stars": 9,
       "tags": [
-        "business-card",
-        "card",
-        "portfolio",
-        "profile",
-        "resume"
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-readme",
+        "portfolio"
       ],
-      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/business-card",
-      "updatedAt": "2026-12-22T23:08:31Z",
-      "url": "https://github.com/carlosferreyra/business-card"
+      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/awesome-uvx",
+      "updatedAt": "2026-12-09T19:16:01Z",
+      "url": "https://github.com/carlosferreyra/awesome-uvx"
     },
     {
-      "demo": "https://ectorial.github.io/wsr/",
-      "description": "A pre-alpha local CI runner scaffold; workflow execution and sandboxing are planned",
-      "name": "wsr",
-      "nameWithOwner": "ectorial/wsr",
-      "owner": "ectorial",
+      "demo": "https://carlosferreyra.github.io/profilectl/",
+      "description": "Cross-platform dotfiles automation with Rust",
+      "name": "profilectl",
+      "nameWithOwner": "carlosferreyra/profilectl",
+      "owner": "carlosferreyra",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-22T17:55:23Z",
-      "stars": 7,
+      "pushedAt": "2026-12-23T10:45:35Z",
+      "stars": 0,
       "tags": [
         "portfolio",
         "wip"
       ],
-      "thumbnail": "https://opengraph.githubassets.com/portfolio/ectorial/wsr",
-      "updatedAt": "2026-11-07T21:51:17Z",
-      "url": "https://github.com/ectorial/wsr"
+      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/profilectl",
+      "updatedAt": "2026-07-08T02:27:39Z",
+      "url": "https://github.com/carlosferreyra/profilectl"
     }
   ]
 }
