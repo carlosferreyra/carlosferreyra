@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:58:50Z",
+  "generatedAt": "2026-12-25T06:08:32Z",
   "projects": [
     {
       "demo": "",
@@ -29,7 +29,7 @@
       "owner": "carlosferreyra",
       "primaryLanguage": "Python",
       "pushedAt": "2026-12-23T11:33:30Z",
-      "stars": 9,
+      "stars": 10,
       "tags": [
         "awesome",
         "awesome-list",
@@ -38,7 +38,7 @@
         "portfolio"
       ],
       "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/awesome-uvx",
-      "updatedAt": "2026-12-09T19:16:01Z",
+      "updatedAt": "2026-12-24T23:14:39Z",
       "url": "https://github.com/carlosferreyra/awesome-uvx"
     },
     {
@@ -48,7 +48,7 @@
       "nameWithOwner": "ectorial/wsr",
       "owner": "ectorial",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-24T21:20:43Z",
+      "pushedAt": "2026-12-25T02:08:54Z",
       "stars": 7,
       "tags": [
         "portfolio",
@@ -123,7 +123,7 @@
       "nameWithOwner": "ectorial/wsr",
       "owner": "ectorial",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-24T21:20:43Z",
+      "pushedAt": "2026-12-25T02:08:54Z",
       "stars": 7,
       "tags": [
         "portfolio",
