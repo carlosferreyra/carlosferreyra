@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:58:15Z",
+  "generatedAt": "2026-12-26T21:54:22Z",
   "projects": [
     {
       "demo": "",
@@ -48,7 +48,7 @@
       "nameWithOwner": "ectorial/wsr",
       "owner": "ectorial",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-26T03:52:21Z",
+      "pushedAt": "2026-12-26T17:24:54Z",
       "stars": 7,
       "tags": [
         "portfolio",
@@ -59,30 +59,13 @@
       "url": "https://github.com/ectorial/wsr"
     },
     {
-      "demo": "https://carlosferreyra.github.io/profilectl/",
-      "description": "Cross-platform dotfiles automation with Rust",
-      "name": "profilectl",
-      "nameWithOwner": "carlosferreyra/profilectl",
-      "owner": "carlosferreyra",
-      "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-24T16:04:46Z",
-      "stars": 0,
-      "tags": [
-        "portfolio",
-        "wip"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/profilectl",
-      "updatedAt": "2026-07-08T02:27:39Z",
-      "url": "https://github.com/carlosferreyra/profilectl"
-    },
-    {
       "demo": "https://carlosferreyra.github.io/codetwin/",
       "description": "A code to diagram/documentation generator.",
       "name": "codetwin",
       "nameWithOwner": "carlosferreyra/codetwin",
       "owner": "carlosferreyra",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-11-19T08:42:56Z",
+      "pushedAt": "2026-12-26T19:50:01Z",
       "stars": 0,
       "tags": [
         "portfolio",
@@ -91,6 +74,23 @@
       "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/codetwin",
       "updatedAt": "2026-11-25T09:26:42Z",
       "url": "https://github.com/carlosferreyra/codetwin"
+    },
+    {
+      "demo": "https://carlosferreyra.github.io/profilectl/",
+      "description": "Cross-platform dotfiles automation with Rust",
+      "name": "profilectl",
+      "nameWithOwner": "carlosferreyra/profilectl",
+      "owner": "carlosferreyra",
+      "primaryLanguage": "Rust",
+      "pushedAt": "2026-12-26T17:17:16Z",
+      "stars": 0,
+      "tags": [
+        "portfolio",
+        "wip"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/profilectl",
+      "updatedAt": "2026-07-08T02:27:39Z",
+      "url": "https://github.com/carlosferreyra/profilectl"
     },
     {
       "demo": "https://informatorioar.github.io/informatorio/",
@@ -117,13 +117,30 @@
   "topic": "portfolio",
   "workingOn": [
     {
+      "demo": "https://carlosferreyra.github.io/codetwin/",
+      "description": "A code to diagram/documentation generator.",
+      "name": "codetwin",
+      "nameWithOwner": "carlosferreyra/codetwin",
+      "owner": "carlosferreyra",
+      "primaryLanguage": "Rust",
+      "pushedAt": "2026-12-26T19:50:01Z",
+      "stars": 0,
+      "tags": [
+        "portfolio",
+        "wip"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/codetwin",
+      "updatedAt": "2026-11-25T09:26:42Z",
+      "url": "https://github.com/carlosferreyra/codetwin"
+    },
+    {
       "demo": "https://ectorial.github.io/wsr/",
       "description": "A pre-alpha local CI runner scaffold; workflow execution and sandboxing are planned",
       "name": "wsr",
       "nameWithOwner": "ectorial/wsr",
       "owner": "ectorial",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-26T03:52:21Z",
+      "pushedAt": "2026-12-26T17:24:54Z",
       "stars": 7,
       "tags": [
         "portfolio",
@@ -132,23 +149,6 @@
       "thumbnail": "https://opengraph.githubassets.com/portfolio/ectorial/wsr",
       "updatedAt": "2026-11-07T21:51:17Z",
       "url": "https://github.com/ectorial/wsr"
-    },
-    {
-      "demo": "https://carlosferreyra.github.io/profilectl/",
-      "description": "Cross-platform dotfiles automation with Rust",
-      "name": "profilectl",
-      "nameWithOwner": "carlosferreyra/profilectl",
-      "owner": "carlosferreyra",
-      "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-24T16:04:46Z",
-      "stars": 0,
-      "tags": [
-        "portfolio",
-        "wip"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/profilectl",
-      "updatedAt": "2026-07-08T02:27:39Z",
-      "url": "https://github.com/carlosferreyra/profilectl"
     }
   ]
 }
