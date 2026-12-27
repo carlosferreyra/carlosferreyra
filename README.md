@@ -90,7 +90,7 @@ March 2021 - Sep 2021
 <details>
 <summary>GitHub activity & languages</summary>
 
-2762 public contributions in the last year.
+2765 public contributions in the last year.
 
 <img src="assets/github-languages.svg" alt="carlosferreyra top languages" width="100%">
 
@@ -100,4 +100,4 @@ March 2021 - Sep 2021
 
 Open to opportunities in developer tooling, infrastructure automation, and backend development. [Let's talk.](mailto:contact@carlosferreyra.com.ar)
 
-<sub>Last synced: 2026-12-27 05:51 UTC</sub>
+<sub>Last synced: 2026-12-27 13:25 UTC</sub>
