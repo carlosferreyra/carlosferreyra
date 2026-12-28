@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:43:51Z",
+  "generatedAt": "2026-12-28T22:32:11Z",
   "projects": [
     {
       "demo": "",
@@ -28,7 +28,7 @@
       "nameWithOwner": "carlosferreyra/awesome-uvx",
       "owner": "carlosferreyra",
       "primaryLanguage": "Python",
-      "pushedAt": "2026-12-23T11:33:30Z",
+      "pushedAt": "2026-12-28T16:06:40Z",
       "stars": 10,
       "tags": [
         "awesome",
@@ -48,7 +48,7 @@
       "nameWithOwner": "ectorial/wsr",
       "owner": "ectorial",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-28T03:55:29Z",
+      "pushedAt": "2026-12-28T21:56:11Z",
       "stars": 7,
       "tags": [
         "portfolio",
@@ -123,7 +123,7 @@
       "nameWithOwner": "ectorial/wsr",
       "owner": "ectorial",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-28T03:55:29Z",
+      "pushedAt": "2026-12-28T21:56:11Z",
       "stars": 7,
       "tags": [
         "portfolio",
@@ -134,21 +134,24 @@
       "url": "https://github.com/ectorial/wsr"
     },
     {
-      "demo": "https://carlosferreyra.github.io/codetwin/",
-      "description": "A code to diagram/documentation generator.",
-      "name": "codetwin",
-      "nameWithOwner": "carlosferreyra/codetwin",
+      "demo": "https://carlosferreyra.github.io/awesome-uvx/",
+      "description": "A curated collection of Python CLI tools available via uvx or pipx.",
+      "name": "awesome-uvx",
+      "nameWithOwner": "carlosferreyra/awesome-uvx",
       "owner": "carlosferreyra",
-      "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-26T19:50:01Z",
-      "stars": 0,
+      "primaryLanguage": "Python",
+      "pushedAt": "2026-12-28T16:06:40Z",
+      "stars": 10,
       "tags": [
-        "portfolio",
-        "wip"
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-readme",
+        "portfolio"
       ],
-      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/codetwin",
-      "updatedAt": "2026-11-25T09:26:42Z",
-      "url": "https://github.com/carlosferreyra/codetwin"
+      "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/awesome-uvx",
+      "updatedAt": "2026-12-24T23:14:39Z",
+      "url": "https://github.com/carlosferreyra/awesome-uvx"
     }
   ]
 }
