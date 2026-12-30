@@ -28,7 +28,7 @@ A pre-alpha local CI runner scaffold; workflow execution and sandboxing are plan
 
 ## Currently building
 
-- 🔭 Working on: [profilectl](https://github.com/carlosferreyra/profilectl) & [wsr](https://github.com/ectorial/wsr)
+- 🔭 Working on: [awesome-uvx](https://github.com/carlosferreyra/awesome-uvx) & [wsr](https://github.com/ectorial/wsr)
 
 ## Technical focus
 
@@ -90,7 +90,7 @@ March 2021 - Sep 2021
 <details>
 <summary>GitHub activity & languages</summary>
 
-2878 public contributions in the last year.
+2904 public contributions in the last year.
 
 <img src="assets/github-languages.svg" alt="carlosferreyra top languages" width="100%">
 
@@ -100,4 +100,4 @@ March 2021 - Sep 2021
 
 Open to opportunities in developer tooling, infrastructure automation, and backend development. [Let's talk.](mailto:contact@carlosferreyra.com.ar)
 
-<sub>Last synced: 2026-12-30 06:36 UTC</sub>
+<sub>Last synced: 2026-12-30 19:37 UTC</sub>
