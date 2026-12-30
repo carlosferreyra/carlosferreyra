@@ -28,7 +28,7 @@ A pre-alpha local CI runner scaffold; workflow execution and sandboxing are plan
 
 ## Currently building
 
-- 🔭 Working on: [codetwin](https://github.com/carlosferreyra/codetwin) & [wsr](https://github.com/ectorial/wsr)
+- 🔭 Working on: [profilectl](https://github.com/carlosferreyra/profilectl) & [wsr](https://github.com/ectorial/wsr)
 
 ## Technical focus
 
@@ -48,8 +48,8 @@ A pre-alpha local CI runner scaffold; workflow execution and sandboxing are plan
 <details>
 <summary>More projects</summary>
 
-- [**codetwin**](https://github.com/carlosferreyra/codetwin) — A code to diagram/documentation generator.
 - [**profilectl**](https://github.com/carlosferreyra/profilectl) — Cross-platform dotfiles automation with Rust
+- [**codetwin**](https://github.com/carlosferreyra/codetwin) — A code to diagram/documentation generator.
 - [**informatorio**](https://github.com/informatorioar/informatorio) — Curso Informatorio - Edicion 2025
 
 </details>
@@ -90,7 +90,7 @@ March 2021 - Sep 2021
 <details>
 <summary>GitHub activity & languages</summary>
 
-2865 public contributions in the last year.
+2878 public contributions in the last year.
 
 <img src="assets/github-languages.svg" alt="carlosferreyra top languages" width="100%">
 
@@ -100,4 +100,4 @@ March 2021 - Sep 2021
 
 Open to opportunities in developer tooling, infrastructure automation, and backend development. [Let's talk.](mailto:contact@carlosferreyra.com.ar)
 
-<sub>Last synced: 2026-12-29 20:00 UTC</sub>
+<sub>Last synced: 2026-12-30 06:36 UTC</sub>
