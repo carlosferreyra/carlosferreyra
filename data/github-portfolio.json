@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:36:55Z",
+  "generatedAt": "2026-12-31T19:53:54Z",
   "projects": [
     {
       "demo": "",
@@ -48,7 +48,7 @@
       "nameWithOwner": "ectorial/wsr",
       "owner": "ectorial",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-30T15:15:00Z",
+      "pushedAt": "2026-12-31T18:22:24Z",
       "stars": 7,
       "tags": [
         "portfolio",
@@ -117,6 +117,23 @@
   "topic": "portfolio",
   "workingOn": [
     {
+      "demo": "https://ectorial.github.io/wsr/",
+      "description": "A pre-alpha local CI runner scaffold; workflow execution and sandboxing are planned",
+      "name": "wsr",
+      "nameWithOwner": "ectorial/wsr",
+      "owner": "ectorial",
+      "primaryLanguage": "Rust",
+      "pushedAt": "2026-12-31T18:22:24Z",
+      "stars": 7,
+      "tags": [
+        "portfolio",
+        "wip"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/portfolio/ectorial/wsr",
+      "updatedAt": "2026-11-07T21:51:17Z",
+      "url": "https://github.com/ectorial/wsr"
+    },
+    {
       "demo": "https://carlosferreyra.github.io/awesome-uvx/",
       "description": "A curated collection of Python CLI tools available via uvx or pipx.",
       "name": "awesome-uvx",
@@ -135,23 +152,6 @@
       "thumbnail": "https://opengraph.githubassets.com/portfolio/carlosferreyra/awesome-uvx",
       "updatedAt": "2026-12-24T23:14:39Z",
       "url": "https://github.com/carlosferreyra/awesome-uvx"
-    },
-    {
-      "demo": "https://ectorial.github.io/wsr/",
-      "description": "A pre-alpha local CI runner scaffold; workflow execution and sandboxing are planned",
-      "name": "wsr",
-      "nameWithOwner": "ectorial/wsr",
-      "owner": "ectorial",
-      "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-30T15:15:00Z",
-      "stars": 7,
-      "tags": [
-        "portfolio",
-        "wip"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/portfolio/ectorial/wsr",
-      "updatedAt": "2026-11-07T21:51:17Z",
-      "url": "https://github.com/ectorial/wsr"
     }
   ]
 }
